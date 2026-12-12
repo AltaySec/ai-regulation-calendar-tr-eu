@@ -1,0 +1,601 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AltaySec//YZ Duzenleme Takvimi TR-AB//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:YZ Düzenleme Takvimi: Türkiye ve AB
+X-WR-TIMEZONE:Europe/Istanbul
+X-WR-CALDESC:Hukuki görüş değildir. Her olayın birincil kaynak bağlan
+ tısı açıklamadadır.
+BEGIN:VEVENT
+UID:TK-001@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20190706
+DTEND;VALUE=DATE:20190707
+SUMMARY:Cumhurbaşkanlığı: yayın\, 2019/12 sayılı Genelge
+DESCRIPTION:2019/12 sayılı Genelge (—). Bilgi ve iletişim güvenliği 
+ tedbirlerine ilişkin genelge Resmî Gazete'de yayımlandı (RG 30823). Ka
+ ynak: https://www.resmigazete.gov.tr/eskiler/2019/07/20190706-10.pdf Kayna
+ k türü: birincil. Doğrulandı: hayır (2026-12-12). Hukuki görüş de
+ ğildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2019/07/20190706-10.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-002@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20200315
+DTEND;VALUE=DATE:20200316
+SUMMARY:BDDK: yayın\, Bankaların Bilgi Sistemleri ve Elektronik Bankacıl
+ ık Hizmetleri Hakkında Yönetmelik
+DESCRIPTION:Bankaların Bilgi Sistemleri ve Elektronik Bankacılık Hizmetl
+ eri Hakkında Yönetmelik (—). Yönetmelik Resmî Gazete'de yayımlandı
+  (RG 31069). Kaynak: https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDet
+ ayIframe?MevzuatTur=7&MevzuatNo=34360&MevzuatTertip=5 Kaynak türü: birin
+ cil. Doğrulandı: evet (2026-12-12). Hukuki görüş değildir.
+URL:https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTu
+ r=7&MevzuatNo=34360&MevzuatTertip=5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-003@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:TCMB: yayın\, Ödeme ve Elektronik Para Kuruluşlarının Bilgi Si
+ stemleri Tebliği
+DESCRIPTION:Ödeme ve Elektronik Para Kuruluşlarının Bilgi Sistemleri Te
+ bliği (—). Tebliğ Resmî Gazete'de yayımlandı (RG 31676). Kaynak: ht
+ tps://www.resmigazete.gov.tr/eskiler/2021/12/20211201-3.htm Kaynak türü:
+  birincil. Doğrulandı: evet (2026-12-12). Hukuki görüş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2021/12/20211201-3.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-004@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20230126
+DTEND;VALUE=DATE:20230127
+SUMMARY:NIST: yayın\, AI RMF 1.0 (NIST AI 100-1)
+DESCRIPTION:AI RMF 1.0 (NIST AI 100-1) (—). NIST Yapay Zekâ Risk Yöneti
+ mi Çerçevesi 1.0 yayımlandı. Kaynak: https://www.nist.gov/itl/ai-risk-
+ management-framework Kaynak türü: birincil. Doğrulandı: evet (2026-12-
+ 12). Hukuki görüş değildir.
+URL:https://www.nist.gov/itl/ai-risk-management-framework
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-005@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20240601
+DTEND;VALUE=DATE:20240602
+SUMMARY:KVKK: yürürlük\, 6698 sayılı Kanun (7499 sayılı Kanunla değ
+ işik)
+DESCRIPTION:6698 sayılı Kanun (7499 sayılı Kanunla değişik) (m.6\, m.
+ 9). 7499 sayılı Kanunla yapılan m.6 ve m.9 değişiklikleri yürürlü
+ ğe girdi. Kaynak: https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6698.pdf Ka
+ ynak türü: birincil. Doğrulandı: evet (2026-12-12). Hukuki görüş de
+ ğildir.
+URL:https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6698.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-006@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20240710
+DTEND;VALUE=DATE:20240711
+SUMMARY:KVKK: yayın\, Kişisel Verilerin Yurt Dışına Aktarılmasına İ
+ lişkin Usul ve Esaslar Hakkında Yönetmelik
+DESCRIPTION:Kişisel Verilerin Yurt Dışına Aktarılmasına İlişkin Usu
+ l ve Esaslar Hakkında Yönetmelik (—). Yönetmelik Resmî Gazete'de yay
+ ımlandı (RG 32598). Kaynak: https://www.resmigazete.gov.tr/eskiler/2024/
+ 07/20240710-2.htm Kaynak türü: birincil. Doğrulandı: evet (2026-12-12)
+ . Hukuki görüş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2024/07/20240710-2.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-007@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20240712
+DTEND;VALUE=DATE:20240713
+SUMMARY:AB: yayın\, Tüzük (AB) 2024/1689 (YZ Yasası)
+DESCRIPTION:Tüzük (AB) 2024/1689 (YZ Yasası) (—). YZ Yasası Avrupa Bi
+ rliği Resmî Gazetesi'nde yayımlandı. Kaynak: https://eur-lex.europa.eu
+ /eli/reg/2024/1689/oj Kaynak türü: birincil. Doğrulandı: evet (2026-12
+ -12). Hukuki görüş değildir.
+URL:https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-008@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+SUMMARY:NIST: yayın\, NIST AI 600-1 (Üretken YZ Profili)
+DESCRIPTION:NIST AI 600-1 (Üretken YZ Profili) (—). Üretken YZ Profili 
+ yayımlandı. Kaynak: https://www.nist.gov/publications/artificial-intelli
+ gence-risk-management-framework-generative-artificial-intelligence Kaynak 
+ türü: birincil. Doğrulandı: evet (2026-12-12). Hukuki görüş değild
+ ir.
+URL:https://www.nist.gov/publications/artificial-intelligence-risk-manageme
+ nt-framework-generative-artificial-intelligence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-009@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20240801
+DTEND;VALUE=DATE:20240802
+SUMMARY:AB: yürürlük\, Tüzük (AB) 2024/1689 (YZ Yasası)
+DESCRIPTION:Tüzük (AB) 2024/1689 (YZ Yasası) (m.113). YZ Yasası yürür
+ lüğe girdi. Kaynak: https://eur-lex.europa.eu/eli/reg/2024/1689/oj Kayna
+ k türü: birincil. Doğrulandı: evet (2026-12-12). Hukuki görüş deği
+ ldir.
+URL:https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-010@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:Ticaret Bakanlığı: yayın\, Yerli Malı Tebliği (SGM-2024/10)
+DESCRIPTION:Yerli Malı Tebliği (SGM-2024/10) (—). Tebliğ Resmî Gazete
+ 'de yayımlandı. Kaynak: https://www.resmigazete.gov.tr/eskiler/2025/01/2
+ 0250125-3.htm Kaynak türü: birincil. Doğrulandı: evet (2026-12-12). Hu
+ kuki görüş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2025/01/20250125-3.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-011@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20250202
+DTEND;VALUE=DATE:20250203
+SUMMARY:AB: yürürlük\, Tüzük (AB) 2024/1689 (YZ Yasası)
+DESCRIPTION:Tüzük (AB) 2024/1689 (YZ Yasası) (m.4\, m.5). Yasak uygulama
+ lar (m.5) ve YZ okuryazarlığı (m.4) uygulanmaya başladı. Kaynak: http
+ s://eur-lex.europa.eu/eli/reg/2024/1689/oj Kaynak türü: birincil. Doğru
+ landı: evet (2026-12-12). Hukuki görüş değildir.
+URL:https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-013@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20250313
+DTEND;VALUE=DATE:20250314
+SUMMARY:SPK: yayın\, Bilgi Sistemleri Yönetimine İlişkin Usul ve Esasla
+ r Tebliği (VII-128.10)
+DESCRIPTION:Bilgi Sistemleri Yönetimine İlişkin Usul ve Esaslar Tebliği
+  (VII-128.10) (—). Tebliğ Resmî Gazete'de yayımlandı (RG 32840). Kay
+ nak: https://www.resmigazete.gov.tr/eskiler/2025/03/20250313-8.htm Kaynak 
+ türü: birincil. Doğrulandı: evet (2026-12-12). Hukuki görüş değild
+ ir.
+URL:https://www.resmigazete.gov.tr/eskiler/2025/03/20250313-8.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-014@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20250319
+DTEND;VALUE=DATE:20250320
+SUMMARY:SGB: yayın\, 7545 sayılı Siber Güvenlik Kanunu
+DESCRIPTION:7545 sayılı Siber Güvenlik Kanunu (—). Kanun Resmî Gazete
+ 'de yayımlandı (RG 32846). Kaynak: https://www.resmigazete.gov.tr/eskile
+ r/2025/03/20250319-1.htm Kaynak türü: birincil. Doğrulandı: evet (2026
+ -12-12). Hukuki görüş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2025/03/20250319-1.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-015@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20250630
+DTEND;VALUE=DATE:20250701
+SUMMARY:SPK: yürürlük\, Bilgi Sistemleri Yönetimine İlişkin Usul ve E
+ saslar Tebliği (VII-128.10)
+DESCRIPTION:Bilgi Sistemleri Yönetimine İlişkin Usul ve Esaslar Tebliği
+  (VII-128.10) (—). Tebliğ yürürlüğe girdi. Kaynak: https://www.resm
+ igazete.gov.tr/eskiler/2025/03/20250313-8.htm Kaynak türü: birincil. Do
+ ğrulandı: evet (2026-12-12). Hukuki görüş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2025/03/20250313-8.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-016@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20250710
+DTEND;VALUE=DATE:20250711
+SUMMARY:AB Komisyonu: yayın\, Genel Amaçlı YZ Uygulama Kuralları
+DESCRIPTION:Genel Amaçlı YZ Uygulama Kuralları (—). Genel Amaçlı YZ 
+ Uygulama Kuralları yayımlandı. Kaynak: https://digital-strategy.ec.euro
+ pa.eu/en/policies/contents-code-gpai Kaynak türü: birincil. Doğrulandı
+ : evet (2026-12-12). Hukuki görüş değildir.
+URL:https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-017@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20250802
+DTEND;VALUE=DATE:20250803
+SUMMARY:AB: yürürlük\, Tüzük (AB) 2024/1689 (YZ Yasası)
+DESCRIPTION:Tüzük (AB) 2024/1689 (YZ Yasası) (Bölüm V). Genel amaçlı
+  YZ modeli yükümlülükleri uygulanmaya başladı. Kaynak: https://eur-l
+ ex.europa.eu/eli/reg/2024/1689/oj Kaynak türü: birincil. Doğrulandı: e
+ vet (2026-12-12). Hukuki görüş değildir.
+URL:https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-020@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20251216
+DTEND;VALUE=DATE:20251217
+SUMMARY:NIST: yayın\, NIST IR 8596 (Cyber AI Profile)\, ilk ön sürüm
+DESCRIPTION:NIST IR 8596 (Cyber AI Profile)\, ilk ön sürüm (—). İlk 
+ ön sürüm yayımlandı. Kaynak: https://csrc.nist.gov/pubs/ir/8596/iprd 
+ Kaynak türü: birincil. Doğrulandı: evet (2026-12-12). Hukuki görüş 
+ değildir.
+URL:https://csrc.nist.gov/pubs/ir/8596/iprd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-021@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20251231
+DTEND;VALUE=DATE:20260101
+SUMMARY:SPK: uyum son günü\, Bilgi Sistemleri Yönetimine İlişkin Usul 
+ ve Esaslar Tebliği (VII-128.10)
+DESCRIPTION:Bilgi Sistemleri Yönetimine İlişkin Usul ve Esaslar Tebliği
+  (VII-128.10) (geçici hüküm). Geçici hükümle tanınan uyum süresi d
+ oldu (kripto varlık hizmet sağlayıcıların m.27'ye uyumu dahil\; diğe
+ r kurumlar için tebliğin geri kalanı). Kaynak: https://www.resmigazete.
+ gov.tr/eskiler/2025/03/20250313-8.htm Kaynak türü: birincil. Doğruland
+ ı: evet (2026-12-12). Hukuki görüş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2025/03/20250313-8.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-022@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:Ticaret Bakanlığı: yürürlük\, Yerli Malı Tebliği (SGM-2024/
+ 10)
+DESCRIPTION:Yerli Malı Tebliği (SGM-2024/10) (—). Tebliğ hükümleri u
+ ygulanmaya başladı. Kaynak: https://www.resmigazete.gov.tr/eskiler/2025/
+ 01/20250125-3.htm Kaynak türü: birincil. Doğrulandı: evet (2026-12-12)
+ . Hukuki görüş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2025/01/20250125-3.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-023@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260130
+DTEND;VALUE=DATE:20260131
+SUMMARY:NIST: görüş son günü\, NIST IR 8596 (Cyber AI Profile)\, ilk 
+ ön sürüm
+DESCRIPTION:NIST IR 8596 (Cyber AI Profile)\, ilk ön sürüm (—). İlk 
+ ön sürüm için görüş süresi kapandı. Kaynak: https://csrc.nist.gov
+ /pubs/ir/8596/iprd Kaynak türü: birincil. Doğrulandı: evet (2026-12-12
+ ). Hukuki görüş değildir.
+URL:https://csrc.nist.gov/pubs/ir/8596/iprd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-026@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:SGB: yayın\, Bilgi ve İletişim Güvenliği Rehberi v1.1
+DESCRIPTION:Bilgi ve İletişim Güvenliği Rehberi v1.1 (—). Rehberin 1.
+ 1 sürümü yayımlandı. Kaynak: https://cdn.siberguvenlik.gov.tr/public/
+ docs/bg_rehber.pdf Kaynak türü: birincil. Doğrulandı: evet (2026-12-12
+ ). Hukuki görüş değildir.
+URL:https://cdn.siberguvenlik.gov.tr/public/docs/bg_rehber.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-027@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:SGB: uyum son günü\, 7545 sayılı Siber Güvenlik Kanunu
+DESCRIPTION:7545 sayılı Siber Güvenlik Kanunu (Geçici m.1(6)). Kanunun 
+ Geçici m.1(6) hükmündeki bir yıllık süre (yayım tarihinden hesaplan
+ ır) doldu. Bu sürümün tarihinde uygulama düzenlemelerinin yayımland
+ ığını gösteren kayıt bulunamadı. 7590 sayılı Kanunla eklenen Geç
+ ici m.2 uyarınca ikincil düzenlemeler çıkarılana kadar mevcut düzenl
+ emelerin uygulanmasına devam edilir. Kaynak: https://www.resmigazete.gov.
+ tr/eskiler/2025/03/20250319-1.htm Kaynak türü: birincil. Doğrulandı: h
+ ayır (2026-12-12). Hukuki görüş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2025/03/20250319-1.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-028@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+SUMMARY:SEDDK: yayın\, Sigortacılık Destek Hizmetleri Hakkında Yönetme
+ lik (değişiklik)
+DESCRIPTION:Sigortacılık Destek Hizmetleri Hakkında Yönetmelik (değiş
+ iklik) (—). Yönetmelik değişikliği Resmî Gazete'de yayımlandı (RG
+  33318). Kaynak: https://www.resmigazete.gov.tr/eskiler/2026/07/20260723-2
+ .htm Kaynak türü: birincil. Doğrulandı: evet (2026-12-12). Hukuki gör
+ üş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2026/07/20260723-2.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-029@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:AB: yayın\, Tüzük (AB) 2026/1744 (Digital Omnibus on AI)
+DESCRIPTION:Tüzük (AB) 2026/1744 (Digital Omnibus on AI) (—). Değişik
+ lik tüzüğü yayımlandı. Kaynak: http://data.europa.eu/eli/reg/2026/17
+ 44/oj Kaynak türü: birincil. Doğrulandı: evet (2026-12-12). Hukuki gö
+ rüş değildir.
+URL:http://data.europa.eu/eli/reg/2026/1744/oj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-030@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:AB: yürürlük\, Tüzük (AB) 2026/1744 (Digital Omnibus on AI)
+DESCRIPTION:Tüzük (AB) 2026/1744 (Digital Omnibus on AI) (—). Değişik
+ lik tüzüğü yürürlüğe girdi. Kaynak: http://data.europa.eu/eli/reg/
+ 2026/1744/oj Kaynak türü: birincil. Doğrulandı: evet (2026-12-12). Huk
+ uki görüş değildir.
+URL:http://data.europa.eu/eli/reg/2026/1744/oj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-031@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:TBMM: yayın\, 7590 sayılı Kanun
+DESCRIPTION:7590 sayılı Kanun (m.26 (7545'e Geçici m.2)). Kanun Resmî G
+ azete'de yayımlandı (RG 33326). Kaynak: https://www.resmigazete.gov.tr/e
+ skiler/2026/07/20260731-2.htm Kaynak türü: birincil. Doğrulandı: evet 
+ (2026-12-12). Hukuki görüş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-2.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-032@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:AB: yürürlük\, Tüzük (AB) 2024/1689 (YZ Yasası)
+DESCRIPTION:Tüzük (AB) 2024/1689 (YZ Yasası) (m.50). Şeffaflık yüküm
+ lülükleri (m.50) uygulanmaya başladı. Kaynak: http://data.europa.eu/el
+ i/reg/2026/1744/oj Kaynak türü: birincil. Doğrulandı: evet (2026-12-12
+ ). Hukuki görüş değildir.
+URL:http://data.europa.eu/eli/reg/2026/1744/oj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-033@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:Cumhurbaşkanlığı: yürürlük\, 2026/9 sayılı Genelge (Yapay 
+ Zekâ Eylem Planı 2026-2030)
+DESCRIPTION:2026/9 sayılı Genelge (Yapay Zekâ Eylem Planı 2026-2030) (
+ —). Genelge Resmî Gazete'de yayımlanarak yürürlüğe girdi (RG 33344
+ ). Kaynak: https://www.resmigazete.gov.tr/eskiler/2026/08/20260818-8.pdf K
+ aynak türü: birincil. Doğrulandı: hayır (2026-12-12). Hukuki görüş
+  değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2026/08/20260818-8.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-034@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:AB: yürürlük\, Tüzük (AB) 2024/2847 (CRA)
+DESCRIPTION:Tüzük (AB) 2024/2847 (CRA) (m.14). Sömürülen açık ve cid
+ di olay bildirim yükümlülüğü uygulanmaya başladı. Kaynak: https://
+ digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act Kaynak tür
+ ü: birincil. Doğrulandı: evet (2026-12-12). Hukuki görüş değildir.
+URL:https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-035@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Cumhurbaşkanlığı: yayın\, 203 sayılı Cumhurbaşkanlığı Ka
+ rarnamesi
+DESCRIPTION:203 sayılı Cumhurbaşkanlığı Kararnamesi (—). Siber Güv
+ enlik Başkanlığı yapısına ilişkin kararname Resmî Gazete'de yayım
+ landı (RG 33416). Kaynak: https://www.resmigazete.gov.tr/eskiler/2026/10/
+ 20261031-12.pdf Kaynak türü: birincil. Doğrulandı: hayır (2026-12-12)
+ . Hukuki görüş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2026/10/20261031-12.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-036@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:NIST: yayın\, NIST SP 2400-102e2026 (saldırgan makine öğrenmesi
+  taksonomisi)\, ilk kamu görüşü sürümü
+DESCRIPTION:NIST SP 2400-102e2026 (saldırgan makine öğrenmesi taksonomis
+ i)\, ilk kamu görüşü sürümü (—). İlk kamu görüşü sürümü y
+ ayımlandı. Kaynak: https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd Kayn
+ ak türü: birincil. Doğrulandı: evet (2026-12-12). Hukuki görüş değ
+ ildir.
+URL:https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-037@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:AB: uyum son günü\, Tüzük (AB) 2024/1689 (YZ Yasası)\, 2026/17
+ 44 ile değişik
+DESCRIPTION:Tüzük (AB) 2024/1689 (YZ Yasası)\, 2026/1744 ile değişik (
+ m.5\, m.50(2)). m.5'e eklenen yeni yasaklar uygulanır\; 2 Ağustos 2026'd
+ an önce piyasaya çıkmış sistemler m.50(2)'ye uyar. Kaynak: http://dat
+ a.europa.eu/eli/reg/2026/1744/oj Kaynak türü: birincil. Doğrulandı: ev
+ et (2026-12-12). Hukuki görüş değildir.
+URL:http://data.europa.eu/eli/reg/2026/1744/oj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-038@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:SGB: görüş son günü\, Siber Dayanıklılık ve Denetim yönetm
+ elik metinleri
+DESCRIPTION:Siber Dayanıklılık ve Denetim yönetmelik metinleri (—). Y
+ önetmelik metinleri 18.11.2026'da görüşe açıldı\; görüş süresi 
+ 3 Aralık 2026'da kapandı. Kaynak: https://www.lexology.com/library/detai
+ l.aspx?g=e04eaeb7-b61c-4204-8df3-e5e347c37d24 Kaynak türü: ikincil. Doğ
+ rulandı: hayır (2026-12-12). Hukuki görüş değildir.
+URL:https://www.lexology.com/library/detail.aspx?g=e04eaeb7-b61c-4204-8df3-
+ e5e347c37d24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-039@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:NIST: yayın\, NIST SP 2400-101 (SI RMF 2.0)\, ilk kamu görüşü 
+ sürümü
+DESCRIPTION:NIST SP 2400-101 (SI RMF 2.0)\, ilk kamu görüşü sürümü (
+ —). İlk kamu görüşü sürümü yayımlandı. Kaynak: https://www.nis
+ t.gov/itl/ai-risk-management-framework Kaynak türü: birincil. Doğruland
+ ı: evet (2026-12-12). Hukuki görüş değildir.
+URL:https://www.nist.gov/itl/ai-risk-management-framework
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-040@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:NIST: görüş son günü\, NIST SP 2400-102e2026
+DESCRIPTION:NIST SP 2400-102e2026 (—). Görüş gönderme son günü. Kay
+ nak: https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd Kaynak türü: birin
+ cil. Doğrulandı: evet (2026-12-12). Hukuki görüş değildir.
+URL:https://csrc.nist.gov/pubs/sp/2400-102/e2026/ipd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-041@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:SPK: uyum son günü\, Bilgi Sistemleri Yönetimine İlişkin Usul 
+ ve Esaslar Tebliği (VII-128.10)
+DESCRIPTION:Bilgi Sistemleri Yönetimine İlişkin Usul ve Esaslar Tebliği
+  (VII-128.10) (m.29(3)). m.29(3) için geçici hükümle tanınan uyum sü
+ resi sona erer (iç denetimi yapacak kişilerin Bilgi Sistemleri Bağıms
+ ız Denetim Lisansına sahip olması). Kaynak: https://www.resmigazete.gov
+ .tr/eskiler/2025/03/20250313-8.htm Kaynak türü: birincil. Doğrulandı: 
+ evet (2026-12-12). Hukuki görüş değildir.
+URL:https://www.resmigazete.gov.tr/eskiler/2025/03/20250313-8.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-044@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:NIST: görüş son günü\, NIST SP 2400-101 (SI RMF 2.0)
+DESCRIPTION:NIST SP 2400-101 (SI RMF 2.0) (—). Görüş gönderme son gü
+ nü. Kaynak: https://www.nist.gov/itl/ai-risk-management-framework Kaynak 
+ türü: birincil. Doğrulandı: evet (2026-12-12). Hukuki görüş değild
+ ir.
+URL:https://www.nist.gov/itl/ai-risk-management-framework
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-045@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:AB: uyum son günü\, Tüzük (AB) 2024/1689 (YZ Yasası)
+DESCRIPTION:Tüzük (AB) 2024/1689 (YZ Yasası) (m.111(3)). 2 Ağustos 2025
+ 'ten önce piyasaya çıkmış genel amaçlı YZ modelleri için uyum sür
+ esi sonu. Kaynak: https://eur-lex.europa.eu/eli/reg/2024/1689/oj Kaynak t
+ ürü: birincil. Doğrulandı: evet (2026-12-12). Hukuki görüş değildi
+ r.
+URL:https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-046@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:AB: yürürlük\, Tüzük (AB) 2024/1689 (YZ Yasası)\, 2026/1744 i
+ le değişik
+DESCRIPTION:Tüzük (AB) 2024/1689 (YZ Yasası)\, 2026/1744 ile değişik (
+ Ek III). Ek III kapsamındaki yüksek riskli sistemler için yükümlülü
+ kler uygulanır (önceki tarih 2 Ağustos 2026). Kaynak: http://data.europ
+ a.eu/eli/reg/2026/1744/oj Kaynak türü: birincil. Doğrulandı: evet (202
+ 6-12-12). Hukuki görüş değildir.
+URL:http://data.europa.eu/eli/reg/2026/1744/oj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-047@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:AB: yürürlük\, Tüzük (AB) 2024/2847 (CRA)
+DESCRIPTION:Tüzük (AB) 2024/2847 (CRA) (m.71). CRA tüm yükümlülükler
+ iyle uygulanır. Kaynak: https://digital-strategy.ec.europa.eu/en/policies
+ /cyber-resilience-act Kaynak türü: birincil. Doğrulandı: evet (2026-12
+ -12). Hukuki görüş değildir.
+URL:https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-048@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20280802
+DTEND;VALUE=DATE:20280803
+SUMMARY:AB: yürürlük\, Tüzük (AB) 2024/1689 (YZ Yasası)\, 2026/1744 i
+ le değişik
+DESCRIPTION:Tüzük (AB) 2024/1689 (YZ Yasası)\, 2026/1744 ile değişik (
+ Ek I). Ek I (ürün mevzuatı) kapsamındaki yüksek riskli sistemler içi
+ n yükümlülükler uygulanır. Kaynak: http://data.europa.eu/eli/reg/2026
+ /1744/oj Kaynak türü: birincil. Doğrulandı: evet (2026-12-12). Hukuki 
+ görüş değildir.
+URL:http://data.europa.eu/eli/reg/2026/1744/oj
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:TK-049@yz-duzenleme-takvimi
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20300802
+DTEND;VALUE=DATE:20300803
+SUMMARY:AB: uyum son günü\, Tüzük (AB) 2024/1689 (YZ Yasası)
+DESCRIPTION:Tüzük (AB) 2024/1689 (YZ Yasası) (m.111(2)). Kamu kurumları
+ nın kullandığı\, 2 Ağustos 2026 öncesi piyasadaki yüksek riskli sis
+ temler için uyum süresi sonu. Kaynak: https://artificialintelligenceact.
+ eu/implementation-timeline/ Kaynak türü: ikincil. Doğrulandı: evet (20
+ 26-12-12). Hukuki görüş değildir.
+URL:https://artificialintelligenceact.eu/implementation-timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,368 @@
+{
+ "TK-001": [
+  "2019/12",
+  "6 temmuz 2019"
+ ],
+ "TK-002": [
+  "31069",
+  "15/3/2020"
+ ],
+ "TK-003": [
+  "31676",
+  "1 aralik 2021"
+ ],
+ "TK-004": [
+  "ai rmf 1\\.0|ai 100-1|january 26, 2023",
+  "january 26, 2023"
+ ],
+ "TK-005": [
+  "7499",
+  "1/6/2024"
+ ],
+ "TK-006": [
+  "yurt disina",
+  "32598",
+  "10 temmuz 2024"
+ ],
+ "TK-007": [
+  "12\\.7\\.2024|12 july 2024",
+  "12\\.7\\.2024"
+ ],
+ "TK-008": [
+  "600-1",
+  "july 26, 2024"
+ ],
+ "TK-009": [
+  "article 113",
+  "entry into force",
+  "1 august 2024"
+ ],
+ "TK-010": [
+  "sgm-2024/10",
+  "25 ocak 2025"
+ ],
+ "TK-011": [
+  "2 february 2025"
+ ],
+ "TK-012": [
+  "2e2025",
+  "march 2025|march \\d+, 2025",
+  "march 2025"
+ ],
+ "TK-013": [
+  "vii- ?128\\.10",
+  "32840",
+  "13 mart 2025"
+ ],
+ "TK-014": [
+  "7545",
+  "32846",
+  "19 mart 2025"
+ ],
+ "TK-015": [
+  "vii- ?128\\.10",
+  "30/6/2025"
+ ],
+ "TK-016": [
+  "july 10, 2025"
+ ],
+ "TK-017": [
+  "2 august 2025"
+ ],
+ "TK-018": [
+  "uretken yapay zeka",
+  "kasim 2025"
+ ],
+ "TK-019": [
+  "304 223",
+  "2025-12"
+ ],
+ "TK-020": [
+  "8596",
+  "december 16, 2025"
+ ],
+ "TK-021": [
+  "31/12/2025"
+ ],
+ "TK-022": [
+  "1/1/2026"
+ ],
+ "TK-023": [
+  "january 30, 2026"
+ ],
+ "TK-024": [
+  "etken yapay zeka",
+  "subat 2026"
+ ],
+ "TK-025": [
+  "is yerlerinde|uretken yapay zeka",
+  "subat 2026"
+ ],
+ "TK-026": [
+  "1\\.1",
+  "surum tarihi: 01\\.03\\.2026"
+ ],
+ "TK-027": [
+  "TARIH_YOK",
+  "gecici madde 1",
+  "bir yil icinde yururluge konulur"
+ ],
+ "TK-028": [
+  "33318",
+  "23 temmuz 2026"
+ ],
+ "TK-029": [
+  "2026/1744",
+  "24\\.7\\.2026"
+ ],
+ "TK-030": [
+  "2026/1744",
+  "entry into force|enter into force",
+  "27 july 2026"
+ ],
+ "TK-031": [
+  "7590",
+  "31 temmuz 2026"
+ ],
+ "TK-032": [
+  "2 august 2026"
+ ],
+ "TK-033": [
+  "2026/9",
+  "18 agustos 2026"
+ ],
+ "TK-034": [
+  "11 september 2026"
+ ],
+ "TK-035": [
+  "203",
+  "31 ekim 2026"
+ ],
+ "TK-036": [
+  "november 9, 2026"
+ ],
+ "TK-037": [
+  "2 december 2026"
+ ],
+ "TK-038": [
+  "siber dayaniklilik",
+  "3 aralik 2026|december 3, 2026"
+ ],
+ "TK-039": [
+  "2400-101|si rmf",
+  "december 9, 2026"
+ ],
+ "TK-040": [
+  "december 18, 2026"
+ ],
+ "TK-041": [
+  "madde 29",
+  "31/12/2026"
+ ],
+ "TK-042": [
+  "18282"
+ ],
+ "TK-043": [
+  "gecici madde 1"
+ ],
+ "TK-044": [
+  "february 8, 2027"
+ ],
+ "TK-045": [
+  "2 august 2027"
+ ],
+ "TK-046": [
+  "2 december 2027"
+ ],
+ "TK-047": [
+  "11 december 2027"
+ ],
+ "TK-048": [
+  "2 august 2028"
+ ],
+ "TK-049": [
+  "2 august 2030"
+ ],
+ "B1": [
+  "madde 13",
+  "en az bes yil"
+ ],
+ "B2": [
+  "madde 13",
+  "butunlugu"
+ ],
+ "B3": [
+  "madde 25",
+  "birincil ve ikincil sistemlerini yurt icinde"
+ ],
+ "B4": [
+  "madde 29",
+  "standart sozlesme"
+ ],
+ "B5": [
+  "madde 29",
+  "turkiye.de (uretim|ar-?ge)|ar-?ge"
+ ],
+ "B6": [
+  "madde 29",
+  "ozel bulut"
+ ],
+ "B7": [
+  "destek hizmeti",
+  "teknik yeterlilik"
+ ],
+ "B8": [
+  "destek hizmeti",
+  "maskelen|sifrelen"
+ ],
+ "B9": [
+  "destek hizmeti",
+  "denetle"
+ ],
+ "B10": [
+  "madde 73",
+  "sir"
+ ],
+ "S1": [
+  "vii- ?128\\.10",
+  "madde 19-",
+  "standart sozlesme"
+ ],
+ "S2": [
+  "madde 19",
+  "bulut"
+ ],
+ "S3": [
+  "madde 19",
+  "kasitli"
+ ],
+ "S4": [
+  "madde 22",
+  "denetim izi"
+ ],
+ "S5": [
+  "madde 27",
+  "yurt icinde"
+ ],
+ "T1": [
+  "madde 12",
+  "on yil"
+ ],
+ "T2": [
+  "madde 16",
+  "bulut"
+ ],
+ "I1": [
+  "destek hizmet",
+  "bilgi sistem"
+ ],
+ "I2": [
+  "destek hizmet",
+  "risk"
+ ],
+ "K1": [
+  "7545",
+  "madde 7"
+ ],
+ "K2": [
+  "madde 16",
+  "hapis"
+ ],
+ "K3": [
+  "madde 8-",
+  "yazilim"
+ ],
+ "K4": [
+  "madde 18-",
+  "yurt disina satis"
+ ],
+ "K5": [
+  "gecici madde 1",
+  "unvan"
+ ],
+ "K6": [
+  "siber dayaniklilik"
+ ],
+ "K7": [
+  "2019/12",
+  "bulut"
+ ],
+ "K8": [
+  "3\\.1\\.8",
+  "zaman damgasi"
+ ],
+ "K9": [
+  "3\\.5\\.3\\.2",
+  "3\\.5\\.3\\.3"
+ ],
+ "K10": [
+  "4\\.3\\.1\\.1",
+  "yurt ici"
+ ],
+ "K11": [
+  "4\\.4\\.1\\.3",
+  "ortak kriter"
+ ],
+ "K12": [
+  "madde 63-",
+  "yerli yazilim urunu teklif eden"
+ ],
+ "K14": [
+  "madde 4-",
+  "yazilim urunlerinin yerli mali",
+  "teknolojik urun belgesi",
+  "%100 yerli katki orani"
+ ],
+ "K13": [
+  "yapay zeka"
+ ],
+ "V1": [
+  "madde 12",
+  "teknik ve idari tedbir"
+ ],
+ "V2": [
+  "madde 9",
+  "yurt disina"
+ ],
+ "V3": [
+  "istem|girdi",
+  "hassas"
+ ],
+ "V4": [
+  "insan gozetim",
+  "izlenebilir"
+ ],
+ "A1": [
+  "article 19",
+  "at least six months"
+ ],
+ "A2": [
+  "article 15",
+  "data poisoning"
+ ],
+ "A3": [
+  "article 25",
+  "written agreement"
+ ],
+ "A4": [
+  "provision 5\\.2\\.1-4\\.1"
+ ],
+ "A5": [
+  "provision 5\\.1\\.2-2"
+ ],
+ "A6": [
+  "provision 5\\.2\\.2-4",
+  "vulnerability disclosure"
+ ],
+ "A7": [
+  "provision 5\\.2\\.4-3",
+  "system prompts"
+ ],
+ "A8": [
+  "provision 5\\.4\\.2-1",
+  "provision 5\\.4\\.2-2"
+ ],
+ "A9": [
+  "firewalls, intrusion detection and prevention systems"
+ ]
+}

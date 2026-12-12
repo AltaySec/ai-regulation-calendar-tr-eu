@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Bu veri setini kullanırsan lütfen aşağıdaki gibi atıf yap."
+title: "YZ Düzenleme Takvimi: Türkiye ve AB"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-12
+license: CC-BY-4.0
+url: "https://huggingface.co/datasets/AltaySec/ai-regulation-calendar-tr-eu"
+abstract: "Yapay zekâ ve siber güvenlikle ilgili Türkiye ve AB düzenlemelerinin tarihlerini ve yükümlülüklerini birincil kaynak bağlantılarıyla veren makine okunur takvim. Hukuki görüş değildir."
+keywords:
+  - yapay zekâ düzenlemesi
+  - AB YZ Yasası
+  - siber güvenlik
+  - KVKK
+  - Türkiye
+authors:
+  - family-names: Yurtsevenler
+    given-names: Fevzi Ege
+    orcid: "https://orcid.org/0009-0008-6518-8944"
+    affiliation: AltaySec

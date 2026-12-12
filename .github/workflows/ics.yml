@@ -1,0 +1,19 @@
+name: ics
+on:
+  push:
+    paths: ["veri/takvim.csv", "betik/ics_uret.py", "takvim.ics"]
+  pull_request:
+    paths: ["veri/**", "betik/**", "takvim.ics"]
+permissions:
+  contents: read
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Şema denetimi
+        run: python3 betik/kontrol.py
+      - name: takvim.ics güncel mi
+        run: |
+          python3 betik/ics_uret.py
+          git diff --exit-code takvim.ics

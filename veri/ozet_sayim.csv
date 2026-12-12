@@ -1,0 +1,22 @@
+tablo,ayirim_1,ayirim_2,satir_sayisi,sayim_tarihi
+yukumlulukler,AB YZ Yasası,,3,2026-12-12
+yukumlulukler,BDDK,,10,2026-12-12
+yukumlulukler,CRA,,1,2026-12-12
+yukumlulukler,ETSI EN 304 223,,5,2026-12-12
+yukumlulukler,KVKK,,4,2026-12-12
+yukumlulukler,SEDDK,,2,2026-12-12
+yukumlulukler,SPK,,5,2026-12-12
+yukumlulukler,TCMB,,2,2026-12-12
+yukumlulukler,kamu ve kritik altyapı,,14,2026-12-12
+takvim,AB,uyum son günü,3,2026-12-12
+takvim,AB,yayın,4,2026-12-12
+takvim,AB,yürürlük,9,2026-12-12
+takvim,ABD-NIST,görüş son günü,3,2026-12-12
+takvim,ABD-NIST,yayın,6,2026-12-12
+takvim,TR,görüş son günü,1,2026-12-12
+takvim,TR,uyum son günü,3,2026-12-12
+takvim,TR,yayın,15,2026-12-12
+takvim,TR,yürürlük,4,2026-12-12
+takvim,uluslararası,yayın,1,2026-12-12
+dogrulama,dogrulandi=false,,9,2026-12-12
+dogrulama,dogrulandi=true,,86,2026-12-12

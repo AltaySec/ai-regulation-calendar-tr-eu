@@ -1,0 +1,225 @@
+{
+ "title": "YZ Düzenleme Takvimi: Türkiye ve AB",
+ "version": "1.0.0",
+ "format": "Frictionless Table Schema",
+ "tables": [
+  {
+   "name": "takvim",
+   "path": "veri/takvim.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "kimlik",
+      "type": "string",
+      "description": "Satır kimliği (TK-001...). Sürümler arasında kalıcıdır; yeni satır yeni kimlik alır."
+     },
+     {
+      "name": "tarih",
+      "type": "date",
+      "description": "Olay günü (ISO 8601). Aralık ve tahmini satırlarda aralığın ilk günü."
+     },
+     {
+      "name": "tarih_bitis",
+      "type": "date",
+      "description": "Yalnız tarih_kesinligi=aralık için aralığın son günü; diğer satırlarda boş."
+     },
+     {
+      "name": "tarih_kesinligi",
+      "type": "string",
+      "description": "kesin | tahmini | aralık",
+      "constraints": {
+       "enum": [
+        "kesin",
+        "tahmini",
+        "aralık"
+       ]
+      }
+     },
+     {
+      "name": "yargi",
+      "type": "string",
+      "description": "TR | AB | ABD-NIST | uluslararası",
+      "constraints": {
+       "enum": [
+        "TR",
+        "AB",
+        "ABD-NIST",
+        "uluslararası"
+       ]
+      }
+     },
+     {
+      "name": "kurum",
+      "type": "string",
+      "description": "Belgeyi yayımlayan ya da uygulayan kurum."
+     },
+     {
+      "name": "belge",
+      "type": "string",
+      "description": "Belgenin adı."
+     },
+     {
+      "name": "madde",
+      "type": "string",
+      "description": "Madde, fıkra ya da bölüm; yoksa —."
+     },
+     {
+      "name": "olay_turu",
+      "type": "string",
+      "description": "yürürlük | uyum son günü | görüş son günü | yayın",
+      "constraints": {
+       "enum": [
+        "yürürlük",
+        "uyum son günü",
+        "görüş son günü",
+        "yayın"
+       ]
+      }
+     },
+     {
+      "name": "sektor",
+      "type": "string",
+      "description": "Sektör ya da çerçeve etiketi."
+     },
+     {
+      "name": "ozet",
+      "type": "string",
+      "description": "Tarafsız tek ya da iki cümle; yorum ve ürün bilgisi yok."
+     },
+     {
+      "name": "kaynak_url",
+      "type": "string",
+      "description": "Birincil (ya da etiketli ikincil) kaynak bağlantısı."
+     },
+     {
+      "name": "kaynak_turu",
+      "type": "string",
+      "description": "birincil | ikincil | haber",
+      "constraints": {
+       "enum": [
+        "birincil",
+        "ikincil",
+        "haber"
+       ]
+      }
+     },
+     {
+      "name": "erisim_tarihi",
+      "type": "date",
+      "description": "Kaynağın son okunduğu gün."
+     },
+     {
+      "name": "dogrulandi",
+      "type": "boolean",
+      "description": "true: kaynak o gün okundu, belirteçler bulundu, tarih kesin. false: okunamadı, belirteç yok ya da tarih tahmini."
+     },
+     {
+      "name": "durum",
+      "type": "string",
+      "description": "geçti | gelecek | gecikti | bekleniyor",
+      "constraints": {
+       "enum": [
+        "geçti",
+        "gelecek",
+        "gecikti",
+        "bekleniyor"
+       ]
+      }
+     }
+    ],
+    "primaryKey": "kimlik"
+   }
+  },
+  {
+   "name": "yukumlulukler",
+   "path": "veri/yukumlulukler.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "kimlik",
+      "type": "string",
+      "description": "Kural kimliği (B1, S1, T1, I1, K1, V1, A1 ...)."
+     },
+     {
+      "name": "sektor",
+      "type": "string",
+      "description": "BDDK | SPK | TCMB | SEDDK | kamu ve kritik altyapı | KVKK | AB YZ Yasası | ETSI EN 304 223 | CRA",
+      "constraints": {
+       "enum": [
+        "BDDK",
+        "SPK",
+        "TCMB",
+        "SEDDK",
+        "kamu ve kritik altyapı",
+        "KVKK",
+        "AB YZ Yasası",
+        "ETSI EN 304 223",
+        "CRA"
+       ]
+      }
+     },
+     {
+      "name": "yargi",
+      "type": "string",
+      "description": "TR | AB | uluslararası",
+      "constraints": {
+       "enum": [
+        "TR",
+        "AB",
+        "uluslararası"
+       ]
+      }
+     },
+     {
+      "name": "kurum",
+      "type": "string",
+      "description": "Kuralı koyan kurum."
+     },
+     {
+      "name": "belge",
+      "type": "string",
+      "description": "Belge adı."
+     },
+     {
+      "name": "madde",
+      "type": "string",
+      "description": "Madde ya da bölüm numarası."
+     },
+     {
+      "name": "ne_istiyor",
+      "type": "string",
+      "description": "Kuralın istediği şey, tarafsız dille. Kimin uyduğunu söylemez."
+     },
+     {
+      "name": "kaynak_url",
+      "type": "string",
+      "description": "Birincil (ya da etiketli ikincil) kaynak bağlantısı."
+     },
+     {
+      "name": "kaynak_turu",
+      "type": "string",
+      "description": "birincil | ikincil | haber",
+      "constraints": {
+       "enum": [
+        "birincil",
+        "ikincil",
+        "haber"
+       ]
+      }
+     },
+     {
+      "name": "erisim_tarihi",
+      "type": "date",
+      "description": "Kaynağın son okunduğu gün."
+     },
+     {
+      "name": "dogrulandi",
+      "type": "boolean",
+      "description": "true: kaynak o gün okundu ve belirteçler bulundu."
+     }
+    ],
+    "primaryKey": "kimlik"
+   }
+  }
+ ]
+}
