@@ -4,8 +4,8 @@
 Kullanım:  python3 betik/dogrula.py [--yaz]
   --yaz   veri/takvim.csv ve veri/yukumlulukler.csv içindeki dogrulandi ve erisim_tarihi alanlarını günceller.
 Gereksinim: curl, pdftotext (poppler). Yalnız standart kütüphane.
-dogrulandi=true: kaynak o gün okunabildi, satırın belirteçleri (kesin tarihli satırlarda tarihin kaynakta basılı biçimi dahil) metinde bulundu ve tarih kesin. Tahmini ya da beklenen
-tarihli satırlar (durum=bekleniyor) her zaman false kalır.
+dogrulandi=true: kaynak o gün okunabildi ve satırın belirteçleri (tarihli satırlarda tarihin kaynakta basılı biçimi dahil) metinde bulundu. Tarih kesin ya da aralık olabilir.
+Tahmini, doğrulanmamış ya da beklenen/belirsiz durumlu satırlar (tarih_kesinligi=tahmini|doğrulanmadı, durum=bekleniyor|belirsiz) her zaman false kalır.
 Okuma: yalnız herkese açık sayfalar; belirteç yok, giriş yok.
 """
 import csv, html, json, os, re, subprocess, sys, tempfile, time, unicodedata, datetime, concurrent.futures as cf
@@ -89,7 +89,7 @@ def main():
         for ad, satir in dosyalar.items():
             for r in satir:
                 k = sonuc[r["kimlik"]]
-                tahmin = r.get("durum") == "bekleniyor" or r.get("tarih_kesinligi") == "tahmini"
+                tahmin = r.get("durum") in ("bekleniyor", "belirsiz") or r.get("tarih_kesinligi") in ("tahmini", "doğrulanmadı")
                 r["dogrulandi"] = "true" if k["sonuc"] == "ok" and not tahmin else "false"
                 r["erisim_tarihi"] = k["erisim_tarihi"]
             with open(os.path.join(KOK, "veri", ad + ".csv"), "w", newline="", encoding="utf-8") as f:

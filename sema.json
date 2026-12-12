@@ -1,6 +1,6 @@
 {
  "title": "YZ Düzenleme Takvimi: Türkiye ve AB",
- "version": "1.0.0",
+ "version": "1.0.1",
  "format": "Frictionless Table Schema",
  "tables": [
   {
@@ -26,12 +26,13 @@
      {
       "name": "tarih_kesinligi",
       "type": "string",
-      "description": "kesin | tahmini | aralık",
+      "description": "kesin | tahmini | aralık | doğrulanmadı (tarih yalnız doğrulanamayan bir kaynaktan; .ics'e girmez)",
       "constraints": {
        "enum": [
         "kesin",
         "tahmini",
-        "aralık"
+        "aralık",
+        "doğrulanmadı"
        ]
       }
      },
@@ -111,17 +112,17 @@
      {
       "name": "dogrulandi",
       "type": "boolean",
-      "description": "true: kaynak o gün okundu, belirteçler bulundu, tarih kesin. false: okunamadı, belirteç yok ya da tarih tahmini."
+      "description": "true: kaynak o gün okundu ve belirteçler bulundu. false: okunamadı, belirteç yok, tarih kaynakta basılı değil ya da tarih tahmini, doğrulanmamış ya da belirsiz."
      },
      {
       "name": "durum",
       "type": "string",
-      "description": "geçti | gelecek | gecikti | bekleniyor",
+      "description": "geçti | gelecek | belirsiz | bekleniyor",
       "constraints": {
        "enum": [
         "geçti",
         "gelecek",
-        "gecikti",
+        "belirsiz",
         "bekleniyor"
        ]
       }

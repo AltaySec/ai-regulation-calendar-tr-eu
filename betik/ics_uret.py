@@ -27,13 +27,13 @@ def uret():
     cikti = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//AltaySec//YZ Duzenleme Takvimi TR-AB//TR",
              "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
              "X-WR-CALNAME:YZ Düzenleme Takvimi: Türkiye ve AB", "X-WR-TIMEZONE:Europe/Istanbul",
-             "X-WR-CALDESC:" + kacis("Hukuki görüş değildir. Her olayın birincil kaynak bağlantısı açıklamadadır.")]
+             "X-WR-CALDESC:" + kacis("Hukuki görüş değildir. Her olayın kaynak bağlantısı, kaynak türü ve doğrulama durumu açıklamadadır.")]
     for r in satirlar:
         if r["tarih_kesinligi"] != "kesin":
             continue
         gun = datetime.date.fromisoformat(r["tarih"])
         son = gun + datetime.timedelta(days=1)
-        acik = f'{r["belge"]} ({r["madde"]}). {r["ozet"]} Kaynak: {r["kaynak_url"]} Kaynak türü: {r["kaynak_turu"]}. ' \
+        acik = f'{r["belge"]} ({r["madde"]}). {r["ozet"]} Kaynak: {r["kaynak_url"]} Kaynak türü: {r["kaynak_turu"]}. Durum: {r["durum"]}. ' \
                f'Doğrulandı: {"evet" if r["dogrulandi"] == "true" else "hayır"} ({r["erisim_tarihi"]}). Hukuki görüş değildir.'
         cikti += ["BEGIN:VEVENT", f'UID:{r["kimlik"]}@yz-duzenleme-takvimi', f"DTSTAMP:{damga}",
                   f'DTSTART;VALUE=DATE:{gun:%Y%m%d}', f'DTEND;VALUE=DATE:{son:%Y%m%d}',

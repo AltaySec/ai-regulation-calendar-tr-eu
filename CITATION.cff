@@ -2,11 +2,12 @@ cff-version: 1.2.0
 message: "Bu veri setini kullanırsan lütfen aşağıdaki gibi atıf yap."
 title: "YZ Düzenleme Takvimi: Türkiye ve AB"
 type: dataset
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-12
 license: CC-BY-4.0
 url: "https://huggingface.co/datasets/AltaySec/ai-regulation-calendar-tr-eu"
-abstract: "Yapay zekâ ve siber güvenlikle ilgili Türkiye ve AB düzenlemelerinin tarihlerini ve yükümlülüklerini birincil kaynak bağlantılarıyla veren makine okunur takvim. Hukuki görüş değildir."
+repository-code: "https://github.com/fevziegeyurtsevenler/ai-regulation-calendar-tr-eu"
+abstract: "Yapay zekâ ve siber güvenlikle ilgili Türkiye ve AB düzenlemelerinin tarihlerini ve yükümlülüklerini kaynak bağlantılarıyla veren makine okunur takvim. Hukuki görüş değildir."
 keywords:
   - yapay zekâ düzenlemesi
   - AB YZ Yasası
