@@ -68,6 +68,26 @@ Tarihli betimsel satır sayıları `veri/ozet_sayim.csv` dosyasındadır.
 - **Tarafsız dil.** Yükümlülük tablosu kuralın ne istediğini yazar. Bir kuruluşun ya da ürünün kurala uyup uymadığı bu veri setinin konusu değildir.
 - **Standart yayını bekleniyor.** AB'nin YZ sistemleri için siber güvenlik standardı olarak hazırlanan prEN 18282'nin yayın tarihi bu sürümde kesin değil.
 
+## Görseller
+
+Grafikler SVG dosyasıdır ve `docs/grafik/tr/` klasöründe yer alır.
+
+![Takvim satırlarının yıllara göre dağılımı](docs/grafik/tr/yil-dagilimi.svg)
+
+![Olay takviminde kurumlara göre satır sayısı](docs/grafik/tr/kurum-dagilimi.svg)
+
+![12 Aralık 2026 sonrası tarihli olaylar](docs/grafik/tr/yaklasan.svg)
+
+## Figures
+
+The charts are SVG files in `docs/grafik/en/`.
+
+![Calendar rows by year](docs/grafik/en/yil-dagilimi.svg)
+
+![Calendar rows by issuing body](docs/grafik/en/kurum-dagilimi.svg)
+
+![Events dated after December 12, 2026](docs/grafik/en/yaklasan.svg)
+
 ## Sınırlar ve bilinen yanlılıklar
 
 - Hukuki görüş değildir. Bir yükümlülüğün size uygulanıp uygulanmadığına avukatınız karar verir.
